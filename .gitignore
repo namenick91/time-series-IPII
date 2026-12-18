@@ -11,7 +11,10 @@ dist/
 .ipynb_checkpoints/
 kernel-ipc-*
 
-docs/presentations/
+hw4/data/Online Retail.xlsx
+
+docs/lectures/
+docs/seminars/
 z0/
 
 AGENTS.md
